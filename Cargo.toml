@@ -3,7 +3,14 @@ name = "rs-ints2arrow-ipc"
 version = "0.1.0"
 edition = "2024"
 
+description = "Convert raw i32 bytes to Arrow IPC stream"
+license = "Apache-2.0"
+repository = "https://github.com/takanoriyanagitani/rs-ints2arrow-ipc"
+documentation = "https://docs.rs/rs-ints2arrow-ipc/latest"
+keywords = ["arrow", "ipc", "wasi", "convert", "i32"]
+
 exclude = [
+  "ints2arrow-ipc.wasm",
 ]
 
 [lints.rust]
